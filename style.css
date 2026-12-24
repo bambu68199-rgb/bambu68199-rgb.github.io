@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; }
+body {
+  max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+  font: 1rem/1.6 system-ui, "Segoe UI", sans-serif;
+  color: light-dark(#1d2430, #e6e9ef); background: light-dark(#fff, #14181f);
+}
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 .5rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+a { color: light-dark(#0b57a4, #8fc1f5); }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+li { margin: .35rem 0; }
+.date { opacity: .75; }
+section[lang="bg"] { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid light-dark(#d5dae2, #333b47); }
